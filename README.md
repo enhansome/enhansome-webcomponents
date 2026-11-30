@@ -243,8 +243,8 @@ A curated list of awesome Web Components tools, articles and resources.
 
 ### Stencil.js
 
-* [Git repository](https://github.com/ionic-team/stencil) ⭐ 13,156 | 🐛 178 | 🌐 TypeScript | 📅 2026-11-28
-* [AnywhereUI](https://github.com/adaleks/anywhere-ui) ⭐ 38 | 🐛 1 | 🌐 TypeScript | 📅 2026-11-29
+* [Git repository](https://github.com/ionic-team/stencil) ⭐ 13,159 | 🐛 178 | 🌐 TypeScript | 📅 2026-11-28
+* [AnywhereUI](https://github.com/adaleks/anywhere-ui) ⭐ 38 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-29
 * [Stencil.js site](https://stenciljs.com/)
 
 ### ComponentForge
@@ -272,7 +272,7 @@ A curated list of awesome Web Components tools, articles and resources.
 
 *Some Web Components*
 
-* [Github Time Elements](https://github.com/github/time-elements) ⭐ 4,068 | 🐛 21 | 🌐 JavaScript | 📅 2026-11-23 by GitHub.
+* [Github Time Elements](https://github.com/github/time-elements) ⭐ 4,071 | 🐛 23 | 🌐 JavaScript | 📅 2026-11-23 by GitHub.
 * [Media Chrome (Custom Elements for Media UIs)](https://github.com/muxinc/media-chrome) ⭐ 2,776 | 🐛 3 | 🌐 TypeScript | 📅 2026-11-12 by Mux, Inc.
 * [Router Manager](https://github.com/erikringsmuth/app-router) ⭐ 605 | 🐛 52 | 🌐 HTML | 📅 2018-01-12 by Erik Ringsmuth.
 * [Mux Open Elements (Custom Elements for Media)](https://github.com/muxinc/elements) ⭐ 363 | 🐛 16 | 🌐 TypeScript | 📅 2026-11-24 by Mux, Inc.
@@ -331,8 +331,8 @@ Your contributions are always welcome!
 
 ## Inspiration
 
-This list was inspired by [awesome-go](https://github.com/avelino/awesome-go) ⭐ 196,629 | 🐛 97 | 🌐 Go | 📅 2026-11-28 and [awesome-python](https://github.com/avelino/awesome-python).
+This list was inspired by [awesome-go](https://github.com/avelino/awesome-go) ⭐ 196,836 | 🐛 98 | 🌐 Go | 📅 2026-11-30 and [awesome-python](https://github.com/avelino/awesome-python).
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-30._
