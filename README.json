@@ -135,7 +135,7 @@
                 "open_issues": 0,
                 "owner": "Granze",
                 "repo": "awesome-polymer",
-                "stars": 400,
+                "stars": 401,
                 "topics": [
                   "awesome",
                   "awesome-list",
@@ -374,11 +374,11 @@
                 "id": 82095231,
                 "language": "TypeScript",
                 "license": "NOASSERTION",
-                "last_commit": "2026-12-01T14:24:59Z",
-                "open_issues": 176,
+                "last_commit": "2026-12-02T00:11:01Z",
+                "open_issues": 183,
                 "owner": "stenciljs",
                 "repo": "core",
-                "stars": 13159,
+                "stars": 13161,
                 "topics": [
                   "custom-element",
                   "design-system",
@@ -483,11 +483,11 @@
                 "id": 79723839,
                 "language": "TypeScript",
                 "license": "NOASSERTION",
-                "last_commit": "2026-12-01T17:43:03Z",
+                "last_commit": "2026-12-02T15:04:03Z",
                 "open_issues": 76,
                 "owner": "teambit",
                 "repo": "bit",
-                "stars": 18508,
+                "stars": 18509,
                 "topics": [
                   "ai",
                   "collaboration",
@@ -630,7 +630,7 @@
             "open_issues": 25,
             "owner": "github",
             "repo": "relative-time-element",
-            "stars": 4071,
+            "stars": 4072,
             "topics": [
               "custom-elements",
               "keep",
@@ -657,7 +657,7 @@
             "open_issues": 3,
             "owner": "muxinc",
             "repo": "media-chrome",
-            "stars": 2775,
+            "stars": 2776,
             "topics": [
               "audio",
               "audio-player",
@@ -708,7 +708,7 @@
             "open_issues": 16,
             "owner": "muxinc",
             "repo": "elements",
-            "stars": 363,
+            "stars": 364,
             "topics": [
               "audio",
               "audio-player",
@@ -942,7 +942,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T20:54:01.158Z",
+    "last_updated": "2026-12-03T02:01:16.759Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome Web Components tools, articles and resources.",
